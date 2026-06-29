@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Договорной сервис MVP</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">ДС</div>
+          <div>
+            <div class="brand-title">Договорной сервис</div>
+            <div class="brand-subtitle">MVP договорной работы</div>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="button button-primary" type="button" data-action="new-request">
+            <span aria-hidden="true">+</span>
+            Новая заявка
+          </button>
+          <button class="icon-button" type="button" title="Сбросить демо-данные" data-action="reset-demo">
+            <span aria-hidden="true">↻</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="workspace">
+        <aside class="sidebar">
+          <section class="side-section" aria-labelledby="role-label">
+            <div class="side-label" id="role-label">Роль</div>
+            <div class="segmented" id="role-switcher"></div>
+          </section>
+
+          <nav class="nav" id="main-nav" aria-label="Основная навигация"></nav>
+
+          <section class="process-panel" aria-live="polite">
+            <div class="side-label">Процесс</div>
+            <div id="process-mini"></div>
+          </section>
+        </aside>
+
+        <main class="main" id="app-main"></main>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
